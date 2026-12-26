@@ -1,0 +1,11 @@
+[package]
+name = "parity"
+version = "0.0.0"
+edition = "2024"
+[workspace]
+[dependencies]
+serde_json = "1"
+md5 = "0.7"
+horizon-seed-map = { path = "../../../../horizon-seed-map" }
+[profile.release]
+opt-level = 3
